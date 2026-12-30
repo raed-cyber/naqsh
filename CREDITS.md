@@ -3,8 +3,7 @@
 - الخلفيات والزخارف: مرسومة بالكود خصيصًا لنقش، بلا صور من مصادر خارجية.
 - الشعار: مصمم لنقش.
 - الخطوط (62 خطًا) من Google Fonts برخص مفتوحة تسمح بالاستخدام التجاري، ونص رخصة كل خط في `assets/fonts`.
-- البرمجيات: React وKonva وreact-konva وzustand وjsPDF (MIT)، وWebLLM (Apache-2.0).
-- النماذج الاختيارية للمساعد: Qwen2.5-1.5B وQwen3-4B (Apache-2.0)، يحمّلها المتصفح من Hugging Face عند طلب المستخدم فقط.
+- البرمجيات: React وKonva وreact-konva وzustand وjsPDF (MIT).
 
 ## الخطوط
 - أميري
