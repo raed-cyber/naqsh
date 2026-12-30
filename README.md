@@ -22,3 +22,11 @@ npm run build              # يبني dist/site المشفّر وdist/naqsh.html
 node scripts/build-site.mjs --fast   # بلا إعادة تشفير الخلفيات
 ```
 تغيير كلمة المرور: عدّل `ADMIN_PASSWORD` في `.env.local`، ثم ابنِ وانشر محتوى `dist/site` في فرع `main`. لا ترفع `.env.local` أبدًا.
+
+## الخلفيات ثلاثية الأبعاد
+`pip install mitsuba scikit-image scipy pillow` وحمّل برنامج Open Image Denoise، ثم:
+
+```
+OIDN=/path/oidnDenoise python3 scripts/studio/scenes.py all story,post,square,a5 2 24 data/studio
+node scripts/studio/import.mjs && node scripts/backgrounds/zones.mjs && npm run build
+```
